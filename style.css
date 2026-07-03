@@ -1,0 +1,245 @@
+/* Base Layout Configuration with English Typography */
+@import url('https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+    direction: ltr; /* Set explicit Left-to-Right reading flow */
+}
+
+.app-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Header & Identity Elements */
+.app-header {
+    text-align: center;
+    margin-bottom: 30px;
+    background: #003366; /* Deep Engineering Navy Blue */
+    color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.app-header h1 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-top: 10px;
+    letter-spacing: 0.5px;
+}
+
+.app-header p {
+    font-size: 14px;
+    color: #a0c4ff;
+    margin-top: 5px;
+}
+
+.icon-box {
+    font-size: 40px;
+    color: #00ebc7;
+}
+
+/* Section Container Cards */
+section {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+    margin-bottom: 25px;
+    border: 1px solid #eef2f5;
+    transition: all 0.3s ease;
+}
+
+h3 {
+    color: #003366;
+    font-size: 19px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #f0f4f8;
+    padding-bottom: 10px;
+}
+
+h3 i {
+    margin-right: 8px; /* Left spacing for English icon orientation */
+    color: #00ebc7;
+}
+
+/* Form controls and input groups */
+.input-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+label {
+    font-weight: 600;
+    color: #4b5563;
+}
+
+select {
+    padding: 10px 15px;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    cursor: pointer;
+    background-color: white;
+}
+
+/* Micro-interaction Button Styles */
+button {
+    padding: 10px 22px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-primary { background: #0056b3; color: white; }
+.btn-primary:hover { background: #004085; }
+
+.btn-success { background: #198754; color: white; width: 100%; max-width: 250px; font-size: 16px; }
+.btn-success:hover { background: #146c43; }
+
+.btn-secondary { background: #6c757d; color: white; }
+.btn-secondary:hover { background: #5a6268; }
+
+/* Mathematical Grid Matrix Topologies */
+.solver-layout {
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.matrix-grid-container { flex: 2; min-width: 300px; }
+.vector-grid-container { flex: 1; min-width: 150px; }
+
+.matrix-grid-container h4, .vector-grid-container h4 {
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.matrix-grid {
+    display: grid;
+    gap: 8px;
+    background: #f8fafc;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px dashed #cbd5e1;
+}
+
+.vector-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    background: #f8fafc;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px dashed #cbd5e1;
+}
+
+.matrix-input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #e2e8f0;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    outline: none;
+}
+
+.matrix-input:focus {
+    border-color: #0056b3;
+    background: #f0f7ff;
+}
+
+.hint-text {
+    font-size: 13px;
+    color: #475569;
+    background: #f1f5f9;
+    padding: 12px;
+    border-left: 4px solid #0056b3; /* Structural accent border on the left */
+    border-radius: 0 6px 6px 0;
+    margin-bottom: 15px;
+}
+
+.actions {
+    margin-top: 25px;
+    display: flex;
+    gap: 15px;
+}
+
+/* Validation Displays & Numeric Pipelines */
+.hidden { display: none !important; }
+
+.error-box {
+    background-color: #fff5f5;
+    color: #cc0000;
+    padding: 15px;
+    border-left: 5px solid #cc0000;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.step-block {
+    background: #fafafa;
+    border-left: 4px solid #003366;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.step-block h5 {
+    color: #003366;
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+.matrix-output-table {
+    margin: 12px 0;
+    border-collapse: collapse;
+}
+
+.matrix-output-table td {
+    border: 1px solid #cbd5e1;
+    padding: 8px 16px;
+    text-align: center;
+    background: white;
+    font-weight: 600;
+    min-width: 65px;
+}
+
+.final-ans {
+    background: #e6f4ea;
+    border-left: 4px solid #198754;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+/* System Footers */
+.app-footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 13px;
+    color: #64748b;
+}

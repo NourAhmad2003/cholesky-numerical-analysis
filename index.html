@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cholesky Solver - Structural Stiffness Matrix Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header class="app-header">
+            <div class="icon-box"><i class="fa-solid fa-calculator-combined"></i></div>
+            <h1>Cholesky Solver for Structural Systems</h1>
+            <p>Matrix Factorization & Linear System Analyzer (Ax = b)</p>
+        </header>
+
+        <main class="app-main">
+            <section class="control-card">
+                <h3><i class="fa-solid fa-sliders"></i> Step 1: System Dimensions</h3>
+                <div class="input-group">
+                    <label for="matrix-size">Stiffness Matrix Size (N × N):</label>
+                    <select id="matrix-size">
+                        <option value="2">2 × 2</option>
+                        <option value="3" selected>3 × 3 (3-Joint Truss)</option>
+                        <option value="4">4 × 4</option>
+                        <option value="5">5 × 5</option>
+                    </select>
+                    <button id="btn-generate" class="btn-primary">Generate Inputs</button>
+                </div>
+            </section>
+
+            <section class="matrix-card hidden" id="matrix-input-section">
+                <h3><i class="fa-solid fa-table-cells"></i> Step 2: Input Matrix [A] and Vector [b]</h3>
+                <p class="hint-text"><i class="fa-solid fa-circle-info"></i> Engineering Note: Ensure that the stiffness matrix is Symmetric (A = Aᵀ) and Positive-Definite to guarantee a stable solution.</p>
+                
+                <div class="solver-layout">
+                    <div class="matrix-grid-container">
+                        <h4>Stiffness Matrix [A]</h4>
+                        <div id="matrix-A-grid" class="matrix-grid"></div>
+                    </div>
+                    
+                    <div class="vector-grid-container">
+                        <h4>Force Vector [b]</h4>
+                        <div id="vector-b-grid" class="vector-grid"></div>
+                    </div>
+                </div>
+
+                <div class="actions">
+                    <button id="btn-solve" class="btn-success"><i class="fa-solid fa-gears"></i> Run Numerical Analysis</button>
+                    <button id="btn-load-demo" class="btn-secondary"><i class="fa-solid fa-lightbulb"></i> Load Demo Problem</button>
+                </div>
+            </section>
+
+            <section class="results-card hidden" id="results-section">
+                <h3><i class="fa-solid fa-square-poll-vertical"></i> Step 3: Numerical Steps & Results</h3>
+                
+                <div id="error-message" class="error-box hidden"></div>
+
+                <div id="solution-output">
+                    </div>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            <p>Numerical Analysis Project | Supervision: Dr. Lubna | Prepared by: Nour Ahmed Abo Al-Roos</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
